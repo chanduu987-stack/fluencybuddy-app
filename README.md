@@ -1,14 +1,10 @@
-# FluencyBuddy — Personal Professional English AI Friend
+# FluencyBuddy — Android APK (Cloud Build via GitHub Actions)
 
-A browser-based Professional English speaking coach featuring Maya, your low-pressure AI friend, workplace roleplays, IPA pronunciation shadowing drills, a spaced-repetition phrasebook, CEFR progress radar, and voice QA diagnostics.
+No Android Studio or coding setup needed!
 
-## Live App (GitHub Pages)
-Once GitHub Pages is enabled (`Settings → Pages → Branch: main`), open:
-`https://chanduu987-stack.github.io/fluencybuddy-app/`
-
-## Features
-- **Talk with Maya**: Live Web Speech voice & text chat with instant "Sound More Pro" phrasing upgrades and filler-word detection.
-- **Workplace Roleplays**: Client Discovery Call, Remote Senior Interview, Executive Standup, Difficult Client Escalation, and Free Friend Chat.
-- **Pronunciation Lab**: 12 executive vocabulary & rhythm drills with IPA, syllable stress, 0.8x slow playback, and live speech scoring.
-- **Pro Phrasebook & Quiz**: 18+ Casual → Professional flashcards with spaced repetition and a 1-minute upgrade quiz.
-- **Voice QA & Optional BYOK**: Built-in mic/voice diagnostics plus optional Gemini API key support stored locally in your browser.
+## How to Build Your APK in 5 Simple Steps
+1. Create a new empty repository on GitHub (e.g., `FluencyBuddy`).
+2. Extract `FluencyBuddy-Android-APK.zip` on your computer.
+3. Upload all extracted files and folders (including the `.github` folder) to your GitHub repo and click **Commit changes**.
+4. Open the **Actions** tab in your GitHub repo — the workflow **Build FluencyBuddy Android APK** will run automatically (about 2–3 minutes).
+5. Once it turns green, click the finished run, scroll to **Artifacts**, download **FluencyBuddy-APK**, unzip `app-debug.apk`, and install it on your Android phone!

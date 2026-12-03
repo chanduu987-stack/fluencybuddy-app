@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.FluencyBuddy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorPrimaryVariant">@color/indigo_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="android:statusBarColor">@color/indigo_primary</item>
+        <item name="android:windowBackground">@color/surface_bg</item>
+    </style>
+</resources>
